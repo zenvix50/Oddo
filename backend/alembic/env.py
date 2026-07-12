@@ -16,6 +16,9 @@ from app.db.base import Base
 from app.models.user import User
 from app.models.asset import Asset
 from app.models.department import Department
+from app.models.booking import Booking
+from app.models.maintenance import Maintenance
+from app.models.transfer import Transfer
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.

@@ -6,6 +6,7 @@ import { DashboardLayout } from "../layouts/DashboardLayout";
 import Login from "../features/auth/Login";
 import Signup from "../features/auth/Signup";
 import ForgotPassword from "../features/auth/ForgotPassword";
+import Dashboard from "../features/dashboard/Dashboard";
 
 // Generic Feature View Generator
 const ViewPlaceholder = ({ title, desc }) => (
@@ -34,7 +35,7 @@ export const AppRoutes = () => {
           </ProtectedRoute>
         }
       >
-        <Route index element={<ViewPlaceholder title="Dashboard" desc="Overview of enterprise assets, allocations, and maintenance." />} />
+        <Route index element={<Dashboard />} />
         <Route path="organization" element={<ViewPlaceholder title="Organization" desc="Manage departments, locations, and user roles." />} />
         <Route path="assets" element={<ViewPlaceholder title="Assets Inventory" desc="Track, create, update, and audit physical assets." />} />
         <Route path="allocations" element={<ViewPlaceholder title="Allocations" desc="Track assigned assets and custodianship history." />} />
