@@ -1,0 +1,23 @@
+# Python dependencies & environments
+backend/venv/
+backend/app.db
+backend/assetflow.db
+backend/.env
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Frontend dependencies & production build output
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# Editor configs & system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
