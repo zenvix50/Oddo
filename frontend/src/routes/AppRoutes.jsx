@@ -7,6 +7,10 @@ import Login from "../features/auth/Login";
 import Signup from "../features/auth/Signup";
 import ForgotPassword from "../features/auth/ForgotPassword";
 import Dashboard from "../features/dashboard/Dashboard";
+import Organization from "../features/organization/Organization";
+import Assets from "../features/assets/Assets";
+import Maintenance from "../features/maintenance/Maintenance";
+import Reports from "../features/reports/Reports";
 
 // Generic Feature View Generator
 const ViewPlaceholder = ({ title, desc }) => (
@@ -36,13 +40,13 @@ export const AppRoutes = () => {
         }
       >
         <Route index element={<Dashboard />} />
-        <Route path="organization" element={<ViewPlaceholder title="Organization" desc="Manage departments, locations, and user roles." />} />
-        <Route path="assets" element={<ViewPlaceholder title="Assets Inventory" desc="Track, create, update, and audit physical assets." />} />
+        <Route path="organization" element={<Organization />} />
+        <Route path="assets" element={<Assets />} />
         <Route path="allocations" element={<ViewPlaceholder title="Allocations" desc="Track assigned assets and custodianship history." />} />
         <Route path="bookings" element={<ViewPlaceholder title="Bookings" desc="Reserve available assets for future projects." />} />
-        <Route path="maintenance" element={<ViewPlaceholder title="Maintenance" desc="Log repair events, maintenance schedules, and issues." />} />
+        <Route path="maintenance" element={<Maintenance />} />
         <Route path="audits" element={<ViewPlaceholder title="Audits" desc="Conduct physical inventories and compliance audits." />} />
-        <Route path="reports" element={<ViewPlaceholder title="Reports" desc="Export asset depreciation charts and utilization metrics." />} />
+        <Route path="reports" element={<Reports />} />
         <Route path="notifications" element={<ViewPlaceholder title="Notifications" desc="View real-time alerts for asset requests and system updates." />} />
       </Route>
 
